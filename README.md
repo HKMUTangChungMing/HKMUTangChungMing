@@ -3,7 +3,7 @@
 
 <table><tr><td valign="top" width="500px">
 
-### ------  前端設計   ------
+### ------  BOX   ------
 
 <!-- recent_releases starts -->
 
@@ -11,7 +11,7 @@
 
 </td><td valign="top" width="500px">
 
-### ----- 應用程式設計   --------
+### ------  BOX   ------
 
 <!-- blog starts -->
 
@@ -20,7 +20,7 @@
 
 </td></tr><tr><td valign="top" width="500px">
 
-### ----- Window操作技巧   --------
+### ------  BOX   ------
 
 <!-- tils starts -->
 
@@ -28,7 +28,7 @@
 </td><td valign="top" width="500px">
 
 
-### ----- BIG Project for MySelf  --------
+### ------  BOX   ------
 
 <!-- blog starts -->
 
@@ -36,7 +36,7 @@
 
 </td></tr><tr><td valign="top" width="500px">
 
-### ----- 遊戲設計   --------
+### ------  BOX   ------
 
 
 
@@ -44,7 +44,7 @@
 
 
 
-### ----- 學校成品project   --------
+### ------  BOX   ------
 
 
 
@@ -52,7 +52,7 @@
 
 </td></tr><tr><td valign="top" width="500px">
 
-### ----- 桌布系列   --------
+### ------  BOX   ------
 
 
 
@@ -60,8 +60,7 @@
 
 
 
-### ----- other   --------
-
+### ------  BOX   ------
 
 
 
